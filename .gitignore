@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.bin
+*.wav
+qairt/
+runtime/qnn_worker
+qnn_bins/
